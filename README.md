@@ -1,4 +1,4 @@
-# Tech Company Analysis Platform
+# Tech Company Analysis Platform 
 
 A full-stack web application designed to analyze and explore technology companies.
 This platform provides insights into hiring trends, layoffs, job roles, salaries,

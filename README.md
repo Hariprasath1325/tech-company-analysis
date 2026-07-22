@@ -11,7 +11,7 @@ company standards, and overall organizational details in one place.
 - Spring Boot
 - Spring Data JPA
 - MySQL
-- REST APIs
+- REST APIs 
 
 ### Frontend
 - React.js

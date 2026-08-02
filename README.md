@@ -12,7 +12,7 @@ company standards, and overall organizational details in one place.
 - Spring Data JPA
 - MySQL
 - REST APIs 
-
+ 
 ### Frontend
 - React.js
 - Axios

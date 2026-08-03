@@ -13,7 +13,7 @@ company standards, and overall organizational details in one place.
 - MySQL
 - REST APIs 
  
-### Frontend
+### Frontend 
 - React.js
 - Axios
 - Chart.js
